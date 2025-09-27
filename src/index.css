@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { background: #0a0a0a; color: #f3f3f3; }
+
+/* Neon helpers */
+.neon-text { text-shadow: 0 0 8px rgba(0,255,255,.6), 0 0 16px rgba(0,255,255,.4); }
+.neon-pink { text-shadow: 0 0 8px rgba(255,20,147,.6), 0 0 16px rgba(255,20,147,.4); }
+.neon-glow { box-shadow: 0 0 24px rgba(0,255,255,.35), inset 0 0 12px rgba(0,255,255,.15); }
+.neon-border { box-shadow: 0 0 0 1px rgba(0,255,255,.35), 0 0 16px rgba(0,255,255,.25); }
